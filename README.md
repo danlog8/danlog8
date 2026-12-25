@@ -1,53 +1,57 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="Daniel (@danlog8) — .D" width="100%" />
+  <img src="./assets/header.svg" alt="Daniel Barros (@danlog8) — .D" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://danlog8.github.io/site">
     <img src="https://img.shields.io/badge/Portf%C3%B3lio-danlog8.github.io-0C0E10?style=for-the-badge&logo=googlechrome&logoColor=E27D60&labelColor=16191D" alt="Portfólio" />
   </a>
-  <a href="https://github.com/danlog8?tab=repositories">
-    <img src="https://img.shields.io/badge/Reposit%C3%B3rios-Explorar-0C0E10?style=for-the-badge&logo=github&logoColor=E27D60&labelColor=16191D" alt="Repositórios" />
+  <a href="https://www.linkedin.com/in/danlog8">
+    <img src="https://img.shields.io/badge/LinkedIn-danlog8-0C0E10?style=for-the-badge&logo=linkedin&logoColor=E27D60&labelColor=16191D" alt="LinkedIn" />
   </a>
-  <img src="https://img.shields.io/badge/Pernambuco-Brasil-0C0E10?style=for-the-badge&logo=pinboard&logoColor=E27D60&labelColor=16191D" alt="Pernambuco, Brasil" />
+  <a href="https://www.upe.br/">
+    <img src="https://img.shields.io/badge/UPE-Caruaru%2C%20PE-0C0E10?style=for-the-badge&logo=academia&logoColor=E27D60&labelColor=16191D" alt="UPE Caruaru" />
+  </a>
 </p>
 
 ---
 
 ### `.` Sobre mim
 
-> *"Um garoto de programa dedicado. :) Acompanhe para descobrir onde registro o que ando aprontando. Sempre aprendendo e evoluindo por aqui, no GitHub."*
+Eu construo **sistemas e aplicações web de ponta a ponta**. Começo antes do código: entendendo o problema real, modelando o fluxo e enxugando a arquitetura. Depois implemento do início ao fim até estar rodando rápido e estável em produção.
 
-- Desenvolvendo aplicações web, automações e projetos práticos de software
-- Foco em código limpo, aprendizado contínuo e resolução de problemas reais
-- Baseado em **Pernambuco, Brasil**
+Curso **Sistemas de Informação** na [Universidade de Pernambuco (UPE Caruaru)](https://www.upe.br/), onde pesquiso aplicações práticas de **inteligência artificial** e desenvolvo ferramentas acadêmicas e projetos autorais.
 
 ---
 
-### `.` Stack & Ferramentas
+### `.` Projetos
+
+| Sistema | Descrição | Stack | Ano |
+| :--- | :--- | :--- | :---: |
+| **[KeyFlow](https://github.com/danlog8/keyflow)** | Sistema voltado para melhoria de processos internos, fluxo contínuo e controle operacional | `TypeScript` · `PostgreSQL` · `HTML` | `2026` |
+| **[Portal & Blog LEA](https://github.com/danlog8/lea)** | Portal institucional do Laboratório de Engenharia de Algoritmos (LEA/UPE), integrando pesquisadores, projetos e produção científica | `HTML` · `CSS` · `JavaScript` | `2026` |
+| **[Blog Acadêmico Docente](https://danlog8.github.io/site#projetos)** | Sistema minimalista de escrita, notas de aula e acervo acadêmico para ensino superior | `HTML` · `CSS` · `Markdown` | `2025` |
+
+---
+
+### `.` Linguagens, Tecnologias & Foco Atual
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Java-0C0E10?style=for-the-badge&logo=openjdk&logoColor=E27D60" alt="Java" />
-  <img src="https://img.shields.io/badge/Python-0C0E10?style=for-the-badge&logo=python&logoColor=E27D60" alt="Python" />
-  <img src="https://img.shields.io/badge/C-0C0E10?style=for-the-badge&logo=c&logoColor=E27D60" alt="C" />
+  <img src="https://img.shields.io/badge/TypeScript-0C0E10?style=for-the-badge&logo=typescript&logoColor=E27D60" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-0C0E10?style=for-the-badge&logo=javascript&logoColor=E27D60" alt="JavaScript" />
   <img src="https://img.shields.io/badge/HTML5-0C0E10?style=for-the-badge&logo=html5&logoColor=E27D60" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-0C0E10?style=for-the-badge&logo=css3&logoColor=E27D60" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-0C0E10?style=for-the-badge&logo=javascript&logoColor=E27D60" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/PostgreSQL-0C0E10?style=for-the-badge&logo=postgresql&logoColor=E27D60" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Java-0C0E10?style=for-the-badge&logo=openjdk&logoColor=E27D60" alt="Java" />
+  <img src="https://img.shields.io/badge/Python-0C0E10?style=for-the-badge&logo=python&logoColor=E27D60" alt="Python" />
   <img src="https://img.shields.io/badge/Jupyter-0C0E10?style=for-the-badge&logo=jupyter&logoColor=E27D60" alt="Jupyter" />
+  <img src="https://img.shields.io/badge/Markdown-0C0E10?style=for-the-badge&logo=markdown&logoColor=E27D60" alt="Markdown" />
   <img src="https://img.shields.io/badge/Git-0C0E10?style=for-the-badge&logo=git&logoColor=E27D60" alt="Git" />
 </p>
 
----
-
-### `.` Projetos em Destaque
-
-| Projeto | Descrição | Foco |
-| :--- | :--- | :--- |
-| **[serverwin2](https://github.com/danlog8/serverwin2)** | Página oficial (versão 01) com foco em interface web | `HTML` · `CSS` |
-| **[projeto2_p2](https://github.com/danlog8/projeto2_p2)** | Software de gerenciamento de academia | `Java` |
-| **[bus-p2](https://github.com/danlog8/bus-p2)** | Sistema de compra e venda de passagens intermunicipais | `Java` |
-| **[projetop2log](https://github.com/danlog8/projetop2log)** | Sistema de logs desenvolvido em Programação 2 | `Java` |
-| **[Cobra0.1](https://github.com/danlog8/Cobra0.1)** | Experimentos e notebooks em Python | `Jupyter` · `Python` |
+- **Aplicações & Portais Web** — *Foco principal*
+- **Backend, SQL & Regras de Negócio** — *Recorrente*
+- **IA, Dados & Algoritmos** — *Pesquisa (LEA / UPE Caruaru)*
 
 ---
 
@@ -65,5 +69,7 @@
 ---
 
 <p align="center">
-  <sub><code>.D</code> · Feito com dedicação por <a href="https://github.com/danlog8">Daniel</a></sub>
+  <em>“Nunca deixe de elogiar quem está ao seu redor hoje; amanhã pode não existir.”</em>
+  <br /><br />
+  <sub><code>.D</code> · © 2026 <a href="https://danlog8.github.io/site">Daniel Barros</a> · Quer trocar uma ideia sobre algum projeto? <a href="https://danlog8.github.io/site">Envie uma mensagem</a></sub>
 </p>
