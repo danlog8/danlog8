@@ -4,14 +4,12 @@
 
 <p align="center">
   <a href="https://danlog8.github.io/site">
-    <img src="https://img.shields.io/badge/Portf%C3%B3lio-danlog8.github.io-0C0E10?style=for-the-badge&logo=googlechrome&logoColor=E27D60&labelColor=16191D" alt="Portfólio" />
+    <img src="https://img.shields.io/badge/danlog8.github.io-0C0E10?style=for-the-badge" alt="danlog8.github.io" />
   </a>
   <a href="https://www.linkedin.com/in/danlog8">
     <img src="https://img.shields.io/badge/LinkedIn-danlog8-0C0E10?style=for-the-badge&logo=linkedin&logoColor=E27D60&labelColor=16191D" alt="LinkedIn" />
   </a>
-  <a href="https://www.upe.br/">
-    <img src="https://img.shields.io/badge/UPE-Caruaru%2C%20PE-0C0E10?style=for-the-badge&logo=academia&logoColor=E27D60&labelColor=16191D" alt="UPE Caruaru" />
-  </a>
+  <img src="https://img.shields.io/badge/Caruaru%2C%20PE-0C0E10?style=for-the-badge" alt="Caruaru, PE" />
 </p>
 
 ---
@@ -20,21 +18,9 @@
 
 Eu construo **sistemas e aplicações web de ponta a ponta**. Começo antes do código: entendendo o problema real, modelando o fluxo e enxugando a arquitetura. Depois implemento do início ao fim até estar rodando rápido e estável em produção.
 
-Curso **Sistemas de Informação** na [Universidade de Pernambuco (UPE Caruaru)](https://www.upe.br/), onde pesquiso aplicações práticas de **inteligência artificial** e desenvolvo ferramentas acadêmicas e projetos autorais.
-
 ---
 
-### `.` Projetos
-
-| Sistema | Descrição | Stack | Ano |
-| :--- | :--- | :--- | :---: |
-| **[KeyFlow](https://github.com/danlog8/keyflow)** | Sistema voltado para melhoria de processos internos, fluxo contínuo e controle operacional | `TypeScript` · `PostgreSQL` · `HTML` | `2026` |
-| **[Portal & Blog LEA](https://github.com/danlog8/lea)** | Portal institucional do Laboratório de Engenharia de Algoritmos (LEA/UPE), integrando pesquisadores, projetos e produção científica | `HTML` · `CSS` · `JavaScript` | `2026` |
-| **[Blog Acadêmico Docente](https://danlog8.github.io/site#projetos)** | Sistema minimalista de escrita, notas de aula e acervo acadêmico para ensino superior | `HTML` · `CSS` · `Markdown` | `2025` |
-
----
-
-### `.` Linguagens, Tecnologias & Foco Atual
+### `.` Linguagens & Tecnologias
 
 <p align="left">
   <img src="https://img.shields.io/badge/TypeScript-0C0E10?style=for-the-badge&logo=typescript&logoColor=E27D60" alt="TypeScript" />
@@ -48,10 +34,6 @@ Curso **Sistemas de Informação** na [Universidade de Pernambuco (UPE Caruaru)]
   <img src="https://img.shields.io/badge/Markdown-0C0E10?style=for-the-badge&logo=markdown&logoColor=E27D60" alt="Markdown" />
   <img src="https://img.shields.io/badge/Git-0C0E10?style=for-the-badge&logo=git&logoColor=E27D60" alt="Git" />
 </p>
-
-- **Aplicações & Portais Web** — *Foco principal*
-- **Backend, SQL & Regras de Negócio** — *Recorrente*
-- **IA, Dados & Algoritmos** — *Pesquisa (LEA / UPE Caruaru)*
 
 ---
 
