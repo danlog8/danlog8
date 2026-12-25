@@ -1,87 +1,95 @@
-<svg width="900" height="220" viewBox="0 0 900 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="900" height="230" viewBox="0 0 900 230" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#EDEDE8" fill-opacity="0.055" />
+      <circle cx="2" cy="2" r="1" fill="#EDEDE8" fill-opacity="0.045" />
     </pattern>
-    <radialGradient id="terracottaGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(105 152) rotate(90) scale(95 95)">
-      <stop stop-color="#E27D60" stop-opacity="0.22" />
+    <radialGradient id="terracottaGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(96 154) rotate(90) scale(95 95)">
+      <stop stop-color="#E27D60" stop-opacity="0.2" />
       <stop offset="1" stop-color="#E27D60" stop-opacity="0" />
     </radialGradient>
     <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#E27D60" />
-      <stop offset="60%" stop-color="#E27D60" stop-opacity="0.35" />
+      <stop offset="65%" stop-color="#E27D60" stop-opacity="0.3" />
       <stop offset="100%" stop-color="#E27D60" stop-opacity="0" />
     </linearGradient>
     <style>
       .dot-pulse {
-        animation: pulse 3.2s ease-in-out infinite;
-        transform-origin: 96px 146px;
+        animation: pulse 3.4s ease-in-out infinite;
+        transform-origin: 70px 150px;
       }
-      .cursor-blink {
-        animation: blink 1.2s step-end infinite;
+      .loop-flow {
+        stroke-dasharray: 165 835;
+        animation: flow 6.5s linear infinite;
       }
       @keyframes pulse {
         0%, 100% { opacity: 1; transform: scale(1); }
         50% { opacity: 0.78; transform: scale(0.94); }
       }
-      @keyframes blink {
-        0%, 100% { opacity: 1; }
-        50% { opacity: 0; }
+      @keyframes flow {
+        from { stroke-dashoffset: 1000; }
+        to { stroke-dashoffset: 0; }
       }
       .eyebrow {
         font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
         font-size: 11px;
-        font-weight: 600;
-        letter-spacing: 2.6px;
+        font-weight: 500;
+        letter-spacing: 2.2px;
         fill: #E27D60;
       }
       .title {
-        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+        font-family: Georgia, 'Times New Roman', serif;
         font-size: 46px;
-        font-weight: 700;
-        letter-spacing: -1.2px;
+        font-weight: 400;
+        letter-spacing: -0.6px;
         fill: #EDEDE8;
       }
       .subtitle {
         font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
-        font-size: 15px;
+        font-size: 14.5px;
         font-weight: 400;
         fill: #999997;
       }
       .handle {
         font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-        font-size: 12px;
-        fill: #5E6166;
+        font-size: 11.5px;
+        fill: #64676C;
       }
     </style>
   </defs>
 
   <!-- Base container -->
-  <rect x="0.5" y="0.5" width="899" height="219" rx="14" fill="#0C0E10" stroke="#1E2228" />
-  <rect x="1" y="1" width="898" height="218" rx="13.5" fill="url(#dotGrid)" />
+  <rect x="0.5" y="0.5" width="899" height="229" rx="14" fill="#0C0E10" stroke="#1E2228" />
+  <rect x="1" y="1" width="898" height="228" rx="13.5" fill="url(#dotGrid)" />
 
-  <!-- Subtle terracotta glow behind the dot -->
-  <circle cx="105" cy="152" r="95" fill="url(#terracottaGlow)" />
+  <!-- Subtle terracotta glow behind the .D dot -->
+  <circle cx="96" cy="154" r="95" fill="url(#terracottaGlow)" />
 
-  <!-- Top subtle accent bar -->
-  <rect x="44" y="0.5" width="160" height="2" rx="1" fill="url(#accentLine)" />
+  <!-- Top subtle accent line -->
+  <rect x="44" y="0.5" width="175" height="2" rx="1" fill="url(#accentLine)" />
+
+  <!-- Subtle { infinity } background motif from danlog8.github.io/site -->
+  <g transform="translate(650, 26) scale(0.62)" opacity="0.42">
+    <path d="M108 32C78 32 66 48 66 78V110C66 128 54 140 34 140C54 140 66 152 66 170V202C66 232 78 248 108 248" stroke="#E27D60" stroke-width="14" stroke-linecap="butt" stroke-linejoin="round" />
+    <path d="M252 32C282 32 294 48 294 78V110C294 128 306 140 326 140C306 140 294 152 294 170V202C294 232 282 248 252 248" stroke="#E27D60" stroke-width="14" stroke-linecap="butt" stroke-linejoin="round" />
+    <path d="M180 140C161 112 141 101 123 101C101 101 88 117 88 140C88 163 101 177 123 177C141 177 161 167 180 140C199 113 219 103 237 103C259 103 272 117 272 140C272 163 259 179 237 179C219 179 199 168 180 140Z" stroke="#EDEDE8" stroke-opacity="0.35" stroke-width="2.2" stroke-linecap="round" />
+    <path d="M180 140C162 114 142 104 124 104C103 104 90 119 90 140C90 161 103 176 124 176C142 176 162 166 180 140C198 114 218 104 236 104C257 104 270 119 270 140C270 161 257 176 236 176C218 176 198 166 180 140Z" stroke="#EDEDE8" stroke-opacity="0.7" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path class="loop-flow" pathLength="1000" d="M180 140C162 114 142 104 124 104C103 104 90 119 90 140C90 161 103 176 124 176C142 176 162 166 180 140C198 114 218 104 236 104C257 104 270 119 270 140C270 161 257 176 236 176C218 176 198 166 180 140Z" stroke="#E27D60" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
 
   <!-- Logo mark: .D -->
-  <g transform="translate(22, 0)">
-    <!-- Terracotta dot -->
-    <circle class="dot-pulse" cx="74" cy="146" r="14" fill="#E27D60" />
-    <!-- Geometric D -->
-    <path d="M104 58 H142 C176 58 198 79 198 110 C198 141 176 162 142 162 H104 V58 Z M123 76 V144 H141 C164 144 178 131 178 110 C178 89 164 76 141 76 H123 Z" fill="#EDEDE8" fill-rule="evenodd" />
+  <g transform="translate(20, 4)">
+    <circle class="dot-pulse" cx="70" cy="150" r="14" fill="#E27D60" />
+    <path d="M100 62 H138 C172 62 194 83 194 114 C194 145 172 166 138 166 H100 V62 Z M119 80 V148 H137 C160 148 174 135 174 114 C174 93 160 80 137 80 H119 Z" fill="#EDEDE8" fill-rule="evenodd" />
   </g>
 
   <!-- Vertical separator -->
-  <line x1="262" y1="54" x2="262" y2="166" stroke="#22262C" stroke-width="1" />
+  <line x1="254" y1="54" x2="254" y2="176" stroke="#22262C" stroke-width="1" />
 
-  <!-- Editorial typography -->
-  <text x="298" y="80" class="eyebrow">DEVELOPER · PERNAMBUCO, BR</text>
-  <text x="296" y="130" class="title">Daniel<tspan fill="#E27D60">.</tspan></text>
-  <text x="298" y="158" class="subtitle">Construindo projetos, explorando ideias e evoluindo a cada commit<tspan class="cursor-blink" fill="#E27D60">_</tspan></text>
+  <!-- Editorial typography aligned with danlog8.github.io/site -->
+  <text x="288" y="82" class="eyebrow">ENGENHEIRO DE SOFTWARE &amp; PESQUISADOR EM IA · UPE CARUARU</text>
+  <text x="286" y="133" class="title">Daniel Barros<tspan fill="#E27D60">.</tspan></text>
+  <text x="288" y="164" class="subtitle">Sistemas e aplicações web de ponta a ponta · Pesquisa aplicada em IA</text>
 
-  <!-- Corner handle -->
-  <text x="858" y="196" text-anchor="end" class="handle">@danlog8</text>
+  <!-- Footer handle -->
+  <text x="862" y="206" text-anchor="end" class="handle">danlog8.github.io/site · @danlog8</text>
 </svg>
