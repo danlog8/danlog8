@@ -20,35 +20,35 @@
   <text x="40" y="32" class="eyebrow">TOP LANGUAGES</text>
 
   <text x="24" y="58" class="idx">01</text>
-  <text x="46" y="58" class="lang">TypeScript</text>
+  <text x="46" y="58" class="lang">Python (Jupyter)</text>
   <rect x="200" y="50" width="165" height="6" rx="3" fill="#181C21" />
-  <rect x="200" y="50" width="71" height="6" rx="3" fill="#E27D60" fill-opacity="1" />
-  <text x="416" y="58" text-anchor="end" class="pct">42.9%</text>
+  <rect x="200" y="50" width="56" height="6" rx="3" fill="#E27D60" fill-opacity="1" />
+  <text x="416" y="58" text-anchor="end" class="pct">34.1%</text>
   <text x="24" y="82" class="idx">02</text>
   <text x="46" y="82" class="lang">Java</text>
   <rect x="200" y="74" width="165" height="6" rx="3" fill="#181C21" />
-  <rect x="200" y="74" width="25" height="6" rx="3" fill="#C8765E" fill-opacity="1" />
-  <text x="416" y="82" text-anchor="end" class="pct">15.4%</text>
+  <rect x="200" y="74" width="36" height="6" rx="3" fill="#C8765E" fill-opacity="1" />
+  <text x="416" y="82" text-anchor="end" class="pct">22.0%</text>
   <text x="24" y="106" class="idx">03</text>
-  <text x="46" y="106" class="lang">PostgreSQL</text>
+  <text x="46" y="106" class="lang">CSS</text>
   <rect x="200" y="98" width="165" height="6" rx="3" fill="#181C21" />
-  <rect x="200" y="98" width="21" height="6" rx="3" fill="#EDEDE8" fill-opacity="0.55" />
-  <text x="416" y="106" text-anchor="end" class="pct">12.7%</text>
+  <rect x="200" y="98" width="27" height="6" rx="3" fill="#EDEDE8" fill-opacity="0.55" />
+  <text x="416" y="106" text-anchor="end" class="pct">16.1%</text>
   <text x="24" y="130" class="idx">04</text>
-  <text x="46" y="130" class="lang">Python (Jupyter)</text>
+  <text x="46" y="130" class="lang">JavaScript</text>
   <rect x="200" y="122" width="165" height="6" rx="3" fill="#181C21" />
-  <rect x="200" y="122" width="19" height="6" rx="3" fill="#EDEDE8" fill-opacity="0.45" />
-  <text x="416" y="130" text-anchor="end" class="pct">11.8%</text>
+  <rect x="200" y="122" width="23" height="6" rx="3" fill="#EDEDE8" fill-opacity="0.45" />
+  <text x="416" y="130" text-anchor="end" class="pct">14.0%</text>
   <text x="24" y="154" class="idx">05</text>
-  <text x="46" y="154" class="lang">JavaScript</text>
+  <text x="46" y="154" class="lang">HTML</text>
   <rect x="200" y="146" width="165" height="6" rx="3" fill="#181C21" />
-  <rect x="200" y="146" width="17" height="6" rx="3" fill="#EDEDE8" fill-opacity="0.35" />
-  <text x="416" y="154" text-anchor="end" class="pct">10.4%</text>
+  <rect x="200" y="146" width="21" height="6" rx="3" fill="#EDEDE8" fill-opacity="0.35" />
+  <text x="416" y="154" text-anchor="end" class="pct">12.9%</text>
   <text x="24" y="178" class="idx">06</text>
-  <text x="46" y="178" class="lang">HTML</text>
+  <text x="46" y="178" class="lang">C</text>
   <rect x="200" y="170" width="165" height="6" rx="3" fill="#181C21" />
-  <rect x="200" y="170" width="11" height="6" rx="3" fill="#EDEDE8" fill-opacity="0.25" />
-  <text x="416" y="178" text-anchor="end" class="pct">6.8%</text>
+  <rect x="200" y="170" width="4" height="6" rx="3" fill="#EDEDE8" fill-opacity="0.25" />
+  <text x="416" y="178" text-anchor="end" class="pct">1.0%</text>
 
   <line x1="24" y1="194" x2="416" y2="194" stroke="#181B20" stroke-width="1" />
   <text x="24" y="212" class="meta">Live from GitHub API</text>
