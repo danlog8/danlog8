@@ -4,23 +4,50 @@
 
 <p align="center">
   <a href="https://danlog8.github.io/site">
-    <img src="https://img.shields.io/badge/danlog8.github.io-0C0E10?style=for-the-badge" alt="danlog8.github.io" />
+    <img src="https://img.shields.io/badge/Website-danlog8.github.io-0C0E10?style=for-the-badge&logo=safari&logoColor=E27D60&labelColor=16191D" alt="Website" />
   </a>
   <a href="https://www.linkedin.com/in/danlog8">
     <img src="https://img.shields.io/badge/LinkedIn-danlog8-0C0E10?style=for-the-badge&logo=linkedin&logoColor=E27D60&labelColor=16191D" alt="LinkedIn" />
   </a>
-  <img src="https://img.shields.io/badge/Caruaru%2C%20PE-0C0E10?style=for-the-badge" alt="Caruaru, PE" />
+  <a href="#-português">
+    <img src="https://img.shields.io/badge/Idioma-PT--BR-0C0E10?style=for-the-badge&logo=googletranslate&logoColor=E27D60&labelColor=16191D" alt="Ler em Português" />
+  </a>
+  <img src="https://img.shields.io/badge/Caruaru%2C%20PE-Brazil-0C0E10?style=for-the-badge&labelColor=16191D" alt="Caruaru, PE — Brazil" />
 </p>
 
 ---
 
-### `.` Sobre mim
+### `.` About Me
 
-Eu construo **sistemas e aplicações web de ponta a ponta**. Começo antes do código: entendendo o problema real, modelando o fluxo e enxugando a arquitetura. Depois implemento do início ao fim até estar rodando rápido e estável em produção.
+**Web Developer | Systems & Digital Solutions**
+
+I build websites, web applications, and custom systems to solve real-world problems and streamline processes.
+
+I study **Information Systems** at the [University of Pernambuco (UPE)](https://www.upe.br/), where I work on academic and independent software projects. I am a co-founder of **LEA (Laboratory of Algorithm Engineering)**, working across research, Python, web development, open data, and visual identity design & maintenance.
+
+My projects include management tools, institutional portals, and custom web applications.
+
+**Explore my projects on my [website](https://danlog8.github.io/site) and GitHub, or get in touch so we can build a solution for your needs.**
+
+<a id="-português"></a>
+<details>
+  <summary>🇧🇷 <strong>Ler descrição em Português</strong></summary>
+  <br />
+
+  **Desenvolvedor Web | Sistemas e Soluções Digitais**
+
+  Desenvolvo sites, aplicações web e sistemas personalizados para resolver problemas reais e melhorar processos.
+
+  Curso **Sistemas de Informação** na [Universidade de Pernambuco (UPE)](https://www.upe.br/), onde desenvolvo projetos acadêmicos e independentes. Sou cofundador do **LEA (Laboratório de Engenharia de Algoritmos)**, com atuação em pesquisa, Python, desenvolvimento web, dados abertos e criação e manutenção de identidade visual.
+
+  Meus projetos incluem ferramentas de gestão, portais institucionais e aplicações web.
+
+  **Explore meus projetos no [site](https://danlog8.github.io/site) e no GitHub ou entre em contato para desenvolvermos uma solução para sua necessidade.**
+</details>
 
 ---
 
-### `.` Linguagens & Tecnologias
+### `.` Languages & Technologies
 
 <p align="left">
   <img src="https://img.shields.io/badge/TypeScript-0C0E10?style=for-the-badge&logo=typescript&logoColor=E27D60" alt="TypeScript" />
@@ -37,15 +64,11 @@ Eu construo **sistemas e aplicações web de ponta a ponta**. Começo antes do c
 
 ---
 
-### `.` Atividade no GitHub
+### `.` GitHub Activity
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=danlog8&show_icons=true&include_all_commits=true&bg_color=0C0E10&title_color=E27D60&text_color=EDEDE8&icon_color=E27D60&border_color=1E2228&border_radius=12" alt="Estatísticas de danlog8" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=danlog8&layout=compact&bg_color=0C0E10&title_color=E27D60&text_color=EDEDE8&border_color=1E2228&border_radius=12" alt="Linguagens mais usadas por danlog8" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=danlog8&background=0C0E10&border=1E2228&stroke=1E2228&ring=E27D60&fire=E27D60&currStreakNum=EDEDE8&sideNums=EDEDE8&currStreakLabel=E27D60&sideLabels=999997&dates=999997&border_radius=12" alt="GitHub Streak de danlog8" />
+  <img src="./assets/stats.svg" alt="GitHub Activity Stats for danlog8" width="49%" />
+  <img src="./assets/languages.svg" alt="Top Languages for danlog8" width="49%" />
 </p>
 
 ---
@@ -53,5 +76,5 @@ Eu construo **sistemas e aplicações web de ponta a ponta**. Começo antes do c
 <p align="center">
   <em>“Nunca deixe de elogiar quem está ao seu redor hoje; amanhã pode não existir.”</em>
   <br /><br />
-  <sub><code>.D</code> · © 2026 <a href="https://danlog8.github.io/site">Daniel Barros</a> · Quer trocar uma ideia sobre algum projeto? <a href="https://danlog8.github.io/site">Envie uma mensagem</a></sub>
+  <sub><code>.D</code> · © 2026 <a href="https://danlog8.github.io/site">Daniel Barros</a> · Want to discuss a project? <a href="https://danlog8.github.io/site">Send a message</a></sub>
 </p>
