@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://danlog8.github.io/site">
+  <a href="https://danlog8.github.io/">
     <img src="https://img.shields.io/badge/Website-danlog8.github.io-E27D60?style=for-the-badge&logo=safari&logoColor=E27D60&labelColor=0C0E10" alt="Website" />
   </a>
   <a href="https://www.linkedin.com/in/danlog8">
@@ -26,7 +26,7 @@ I study **Information Systems** at the [University of Pernambuco (UPE)](https://
 
 My projects include management tools, institutional portals, and full-cycle web applications.
 
-**Explore my projects on my [website](https://danlog8.github.io/site) and GitHub, or get in touch so we can build a solution for your needs.**
+**Explore my projects on my [website](https://danlog8.github.io/) and GitHub, or get in touch so we can build a solution for your needs.**
 
 <a id="-português"></a>
 <details>
@@ -41,7 +41,7 @@ My projects include management tools, institutional portals, and full-cycle web 
 
   Meus projetos incluem ferramentas de gestão, portais institucionais e aplicações web.
 
-  **Explore meus projetos no [site](https://danlog8.github.io/site) e no GitHub ou entre em contato para desenvolvermos uma solução para sua necessidade.**
+  **Explore meus projetos no [site](https://danlog8.github.io/) e no GitHub ou entre em contato para desenvolvermos uma solução para sua necessidade.**
 </details>
 
 ---
@@ -76,5 +76,5 @@ My projects include management tools, institutional portals, and full-cycle web 
 <p align="center">
   <em>“Nunca deixe de elogiar quem está ao seu redor hoje; amanhã pode não existir.”</em>
   <br /><br />
-  <sub><code>.D</code> · © 2026 <a href="https://danlog8.github.io/site">Daniel Barros</a> · Want to discuss a project? <a href="https://danlog8.github.io/site">Send a message</a></sub>
+  <sub><code>.D</code> · © 2026 <a href="https://danlog8.github.io/">Daniel Barros</a> · Want to discuss a project? <a href="https://danlog8.github.io/">Send a message</a></sub>
 </p>
