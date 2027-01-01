@@ -52,5 +52,5 @@
 
   <line x1="24" y1="194" x2="416" y2="194" stroke="#181B20" stroke-width="1" />
   <text x="24" y="212" class="meta">Live from GitHub API</text>
-  <text x="416" y="212" text-anchor="end" class="meta">2026-12-31 UTC</text>
+  <text x="416" y="212" text-anchor="end" class="meta">2027-01-01 UTC</text>
 </svg>
